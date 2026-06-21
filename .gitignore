@@ -1,9 +1,13 @@
+# Python
 venv/
 __pycache__/
 *.pyc
 
+# Logs
 logs/*.log
 
-*.parquet
-
-.env
+# Generated pipeline outputs
+bronze/
+silver/
+gold/
+reports/*.csv
