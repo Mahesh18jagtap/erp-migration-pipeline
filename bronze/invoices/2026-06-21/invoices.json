@@ -1,0 +1,18 @@
+[
+    {
+        "invoice_id": 1001,
+        "cust_id": 101,
+        "invoice_amt": "\u00e2\u201a\u00b912000",
+        "currency": "INR",
+        "status": "Paid",
+        "txn_date": "21/06/2026"
+    },
+    {
+        "invoice_id": 1002,
+        "cust_id": 102,
+        "invoice_amt": "$500",
+        "currency": "USD",
+        "status": "Pending",
+        "txn_date": "20/06/2026"
+    }
+]

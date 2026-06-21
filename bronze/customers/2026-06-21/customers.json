@@ -1,0 +1,16 @@
+[
+    {
+        "cust_id": 101,
+        "cust_name": "ABC Ltd",
+        "email": "accounts@abcltd.com",
+        "country": "India",
+        "created_date": "2024-01-15"
+    },
+    {
+        "cust_id": 102,
+        "cust_name": "XYZ Pvt Ltd",
+        "email": "finance@xyz.com",
+        "country": "USA",
+        "created_date": "2024-03-20"
+    }
+]
